@@ -1,3 +1,3 @@
 # Live Demo #
 
-https://github.com/M7modgithub/CSS-HTML_Template_2.git
+ https://m7modgithub.github.io/CSS-HTML_Template_2/
